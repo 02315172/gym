@@ -1,0 +1,126 @@
+/*estilo general*/
+body{
+	margin:0;
+	font-family: arial,helmetica, sans-serif;
+	background-color: BLACK;
+	
+}
+/*menu*/
+nav{
+	background-color: black;
+	padding:15px;
+	text-align:center;
+}
+/*enlaces*/
+nav a{
+	color: white;
+	text-decoration:none;
+	margin:20px;
+	font-size:18;
+	padding:10px 15px;
+}
+/* efecto al pasar el mouse*/
+nav a:hover{
+	background-color: red;
+	border-radius:5px;
+}
+.contenedor{
+  background: black;
+  width: 100%;
+  margin: auto;
+  height:50%
+}
+header{
+  height:400;
+  background-image: url("../img/g.jpg");
+  background-position: center;
+  background-size: cover;
+}
+main{
+  background: BLACK;
+  padding: 10px 20px;
+}
+main .foto{
+  width: 168px;
+  height: 160px;
+  background-color: #2E0D05;
+  border-radius:50%;
+  margin: -90px 0 20px 0;
+  border: 10px DASHED black;
+}
+main .foto img{
+  widht: 90%;
+  border-radius:50%;
+}
+footer{
+  background:#394359 ;
+  text-align: justify;
+  padding: 30px;
+  color: black;
+}
+.uno{
+	color:#E3391B;
+}
+.dos{
+	color:#B5AAA8;
+}
+.tres{
+	color:#B089AB;
+}
+.psi{
+	height:300;
+	width: 600;
+  background-image: url("../img/E.jpg");
+  background-position: center;
+  background-size: cover;
+}
+.fis{
+	height:300;
+	width: 600;
+  background-image: url("../img/p.jpg");
+  background-position: center;
+  background-size: cover;
+}
+.tipos{
+	margin:1;
+	font-family: arial,helmetica, sans-serif;
+	background-color: white;
+	  background-image: url("../img/fo.jpg");
+}
+.cuatro{
+	background: grey;
+    width: 50%;
+    margin: 30px 290px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+.cinco{
+	background: #877F29;
+    width: 50%;
+    margin: 30px 290px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+.suplementos{
+	margin:1;
+	font-family: arial,helmetica, sans-serif;
+	background-color: #8D968E;
+	  background-image: url("../img/su.webp");
+}
+.seis{
+	color: red;
+}
+.siete{
+text-align: justify;
+}
+.ocho{
+	color:#114219;
+}
+.vitaminas{
+	background: white;
+    width: 80%;
+    margin: auto;
+    width: 50%;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
